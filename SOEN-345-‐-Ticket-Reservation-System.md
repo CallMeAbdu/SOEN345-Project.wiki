@@ -56,7 +56,7 @@ Layers:
 
 ------------------------------------------------------------------------
 
-# 4. Component Diagram (PlantUML)
+# 4. Component Diagram
 
 <img width="708" height="738" alt="image" src="https://github.com/user-attachments/assets/028a93ac-4502-4ca8-917d-c66bc965503b" />
 
